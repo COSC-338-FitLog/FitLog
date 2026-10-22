@@ -142,7 +142,7 @@ FitLog also helps users stay consistent through workout schedules, reminders, ac
 
 ## Wireframes
 
-
+![FitLog Wireframes](assets/original.jpeg)
 
 ### [BONUS] Digital Wireframes & Mockups
 
