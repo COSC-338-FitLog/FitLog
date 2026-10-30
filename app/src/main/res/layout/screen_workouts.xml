@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout style="@style/FitLog.Screen">
+        <TextView style="@style/FitLog.Title" android:text="@string/workouts" />
+        <TextView style="@style/FitLog.Body" android:text="@string/workouts_intro" />
+        <TextView style="@style/FitLog.Body" android:text="@string/mockup_notice" />
+        <TextView style="@style/FitLog.Section" android:text="@string/fitness_goal" />
+        <TextView style="@style/FitLog.Card" android:text="@string/goal_placeholder" />
+        <TextView style="@style/FitLog.Section" android:text="@string/workout_routines" />
+        <TextView style="@style/FitLog.Card" android:text="@string/routine_upper" />
+        <TextView style="@style/FitLog.Card" android:text="@string/routine_lower" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/log_workout" style="@style/FitLog.Button" android:text="@string/log_workout" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

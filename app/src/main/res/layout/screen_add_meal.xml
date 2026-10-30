@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout style="@style/FitLog.Screen">
+        <TextView style="@style/FitLog.Title" android:text="@string/add_meal" />
+        <TextView style="@style/FitLog.Body" android:text="@string/form_notice" />
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/FitLog.Field"
+            android:hint="@string/meal_name">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/input_meal_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textCapSentences"
+                android:maxLines="1"
+                android:imeOptions="actionNext" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/FitLog.Field"
+            android:hint="@string/calories">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/input_calories"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="numberDecimal"
+                android:maxLines="1"
+                android:imeOptions="actionNext" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/FitLog.Field"
+            android:hint="@string/protein">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/input_protein"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="numberDecimal"
+                android:maxLines="1"
+                android:imeOptions="actionNext" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/FitLog.Field"
+            android:hint="@string/carbs">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/input_carbs"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="numberDecimal"
+                android:maxLines="1"
+                android:imeOptions="actionNext" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/FitLog.Field"
+            android:hint="@string/fat">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/input_fat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="numberDecimal"
+                android:maxLines="1"
+                android:imeOptions="actionDone" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/save_meal" style="@style/FitLog.Button" android:text="@string/save_meal" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/cancel_meal" style="@style/FitLog.CancelButton" android:text="@string/cancel_meal" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

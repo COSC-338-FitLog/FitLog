@@ -1,0 +1,37 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Local IDE state and Kotlin/build caches.
+.idea/
+.vscode/
+.kotlin/
+build/
+*.hprof
+
+# Local secrets and signing credentials.
+.env
+.env.*
+!.env.example
+!.env.sample
+*.jks
+*.keystore
+*.pem
+*.key
+keystore.properties
+signing.properties
+credentials*.json
+service-account*.json
+.secrets/

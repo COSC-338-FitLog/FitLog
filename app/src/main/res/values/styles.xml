@@ -1,0 +1,67 @@
+<resources>
+    <style name="FitLog.Screen" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">24dp</item>
+    </style>
+    <style name="FitLog.Title" parent="FitLog.TitleBase" />
+    <style name="FitLog.TitleBase" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">30sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+    <style name="FitLog.Body" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/fitlog_gray_text</item>
+        <item name="android:layout_marginTop">8dp</item>
+    </style>
+    <style name="FitLog.Section" parent="FitLog.SectionBase" />
+    <style name="FitLog.SectionBase" parent="FitLog.Body">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:layout_marginTop">24dp</item>
+    </style>
+    <style name="FitLog.Card" parent="FitLog.Body">
+        <item name="android:background">@drawable/mockup_card</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:lineSpacingExtra">6dp</item>
+    </style>
+    <style name="FitLog.Button" parent="Widget.Material3.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">24dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="backgroundTint">@color/black</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+    <style name="FitLog.CancelButton" parent="FitLog.Button">
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="backgroundTint">@color/white</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="strokeColor">@color/fitlog_gray_border</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+    <style name="FitLog.Field" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">16dp</item>
+    </style>
+    <style name="FitLog.Weekday" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:minWidth">56dp</item>
+        <item name="backgroundTint">@color/weekday_background</item>
+        <item name="android:textColor">@color/weekday_text</item>
+        <item name="strokeColor">@color/fitlog_gray_border</item>
+    </style>
+    <style name="FitLog.NavigationIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/fitlog_gray_selected</item>
+    </style>
+</resources>
