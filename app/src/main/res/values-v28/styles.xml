@@ -1,0 +1,8 @@
+<resources>
+    <style name="FitLog.Title" parent="FitLog.TitleBase">
+        <item name="android:accessibilityHeading">true</item>
+    </style>
+    <style name="FitLog.Section" parent="FitLog.SectionBase">
+        <item name="android:accessibilityHeading">true</item>
+    </style>
+</resources>

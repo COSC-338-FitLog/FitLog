@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout style="@style/FitLog.Screen">
+        <TextView style="@style/FitLog.Title" android:text="@string/schedule" />
+        <TextView style="@style/FitLog.Body" android:text="@string/schedule_intro" />
+        <TextView style="@style/FitLog.Body" android:text="@string/mockup_notice" />
+        <TextView style="@style/FitLog.Section" android:text="@string/weekday" />
+        <TextView style="@style/FitLog.Body" android:text="@string/weekday_notice" />
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:scrollbars="none">
+            <com.google.android.material.button.MaterialButtonToggleGroup
+                android:id="@+id/weekdays"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:singleSelection="true"
+                app:selectionRequired="true"
+                app:checkedButton="@id/day_mon">
+                <com.google.android.material.button.MaterialButton android:id="@+id/day_mon" style="@style/FitLog.Weekday" android:text="@string/mon" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/day_tue" style="@style/FitLog.Weekday" android:text="@string/tue" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/day_wed" style="@style/FitLog.Weekday" android:text="@string/wed" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/day_thu" style="@style/FitLog.Weekday" android:text="@string/thu" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/day_fri" style="@style/FitLog.Weekday" android:text="@string/fri" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/day_sat" style="@style/FitLog.Weekday" android:text="@string/sat" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/day_sun" style="@style/FitLog.Weekday" android:text="@string/sun" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+        </HorizontalScrollView>
+        <TextView style="@style/FitLog.Section" android:text="@string/schedule_monday" android:id="@+id/schedule_day" />
+        <TextView style="@style/FitLog.Card" android:text="@string/schedule_empty" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

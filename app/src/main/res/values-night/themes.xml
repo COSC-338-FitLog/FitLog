@@ -1,0 +1,4 @@
+<resources>
+    <!-- Keep first-sprint wireframes grayscale in either system appearance. -->
+    <style name="Base.Theme.FitLog" parent="Theme.Material3.Light.NoActionBar" />
+</resources>

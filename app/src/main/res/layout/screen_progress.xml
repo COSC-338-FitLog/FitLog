@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout style="@style/FitLog.Screen">
+        <TextView style="@style/FitLog.Title" android:text="@string/progress" />
+        <TextView style="@style/FitLog.Body" android:text="@string/progress_intro" />
+        <TextView style="@style/FitLog.Body" android:text="@string/mockup_notice" />
+        <TextView style="@style/FitLog.Section" android:text="@string/workout_history" />
+        <TextView style="@style/FitLog.Card" android:text="@string/history_empty" />
+        <TextView style="@style/FitLog.Section" android:text="@string/progress_chart" />
+        <TextView style="@style/FitLog.Card" android:text="@string/chart_placeholder" android:minHeight="200dp" android:gravity="center" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
