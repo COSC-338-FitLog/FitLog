@@ -158,7 +158,8 @@ FitLog also helps users stay consistent through workout schedules, reminders, ac
 
 [Add screenshot of your Project Board with three milestones visible in
 this section]
-<img src="YOUR_WIREFRAME_IMAGE_URL" width=600>
+<img width="2876" height="1548" alt="image" src="https://github.com/user-attachments/assets/5ecd3577-f552-4e2c-93e7-271eda3461fd" />
+
 
 ## Issue cards
 
