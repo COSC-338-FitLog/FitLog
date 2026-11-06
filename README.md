@@ -169,7 +169,11 @@ this section]
 ## Issues worked on this sprint
 
 - List the issues you completed this sprint
-- [Add giphy that shows current build progress for Milestone 2. Note: We will be looking for progression of work between Milestone 2 and 3. Make sure your giphys are not duplicated and clearly show the change from Sprint 1 to 2.]
+<img width="2834" height="828" alt="image" src="https://github.com/user-attachments/assets/2198ea6b-78b6-421c-9fdf-4e6ae514f37b" />
+<img width="2880" height="1334" alt="image" src="https://github.com/user-attachments/assets/40ef9609-92de-4e78-aeca-6c82be60b6e2" />
+
+## Recording of project
+YouTube Link: https://youtu.be/ISSQvrt1pZ8
 
 <br>
 
