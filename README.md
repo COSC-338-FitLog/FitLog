@@ -46,9 +46,9 @@ FitLog also helps users stay consistent through workout schedules, reminders, ac
 ### 2. Screen Archetypes
 
 - **Home / Dashboard Screen**
-  - Users can view an overview of their daily fitness activities.
-  - Users can see their scheduled workouts and daily nutritional intake.
-  - Users can quickly access workout and meal tracking features.
+  [X] Users can view an overview of their daily fitness activities.
+  [X] Users can see their scheduled workouts and daily nutritional intake.
+  [X] Users can quickly access workout and meal tracking features.
 
 - **Workout Planner Screen**
   - Users can browse exercise routines based on their fitness goals.
@@ -62,8 +62,8 @@ FitLog also helps users stay consistent through workout schedules, reminders, ac
 
 - **Meal Planner & Tracker Screen**
   - Users can plan meals based on their fitness goals.
-  - Users can record meals and track calories and macronutrients.
-  - Users can review their daily nutritional intake.
+  [X] Users can record meals and track calories and macronutrients.
+  [X] Users can review their daily nutritional intake.
 
 - **Progress Tracking Screen**
   - Users can view charts and statistics showing their workout progress.
@@ -108,9 +108,9 @@ FitLog also helps users stay consistent through workout schedules, reminders, ac
 **Flow Navigation** (Screen to Screen)
 
 - **Home / Dashboard Screen**
-  - Navigate to Workout Planner to view planned exercises.
-  - Navigate to Meal Tracker to record daily meals.
-  - Navigate to Workout Schedule to view upcoming workouts.
+  [X] Navigate to Workout Planner to view planned exercises.
+  = Navigate to Meal Tracker to record daily meals.
+  [X] Navigate to Workout Schedule to view upcoming workouts.
 
 - **Workout Planner Screen**
   - Select a workout routine based on a fitness goal.
