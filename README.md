@@ -61,7 +61,7 @@ FitLog also helps users stay consistent through workout schedules, reminders, ac
   - Users can add notes about their workout experiences.
 
 - **Meal Planner & Tracker Screen**
-  - Users can plan meals based on their fitness goals.
+  [X] Users can plan meals based on their fitness goals.
   [X] Users can record meals and track calories and macronutrients.
   [X] Users can review their daily nutritional intake.
 
