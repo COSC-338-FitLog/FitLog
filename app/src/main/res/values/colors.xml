@@ -1,9 +1,12 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
-    <color name="fitlog_gray_text">#555555</color>
-    <color name="fitlog_gray_surface">#F5F5F5</color>
-    <color name="fitlog_gray_border">#CCCCCC</color>
-    <color name="fitlog_gray_selected">#DDDDDD</color>
+    <color name="fitlog_background">#F5F3EE</color>
+    <color name="fitlog_surface">#FCFBF8</color>
+    <color name="fitlog_text">#151916</color>
+    <color name="fitlog_muted">#5A625C</color>
+    <color name="fitlog_border">#E1DDD5</color>
+    <color name="fitlog_track">#E4E1DA</color>
+    <color name="fitlog_selected">#DDEFE2</color>
+    <color name="fitlog_accent">#1E6B45</color>
+    <color name="fitlog_on_accent">#FFFFFF</color>
+    <color name="fitlog_chart_fill">#331E6B45</color>
 </resources>

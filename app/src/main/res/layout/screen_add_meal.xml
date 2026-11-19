@@ -1,70 +1,120 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:fillViewport="true">
-    <LinearLayout style="@style/FitLog.Screen">
-        <TextView style="@style/FitLog.Title" android:text="@string/add_meal" />
-        <TextView style="@style/FitLog.Body" android:text="@string/form_notice" />
-        <com.google.android.material.textfield.TextInputLayout
-            style="@style/FitLog.Field"
-            android:hint="@string/meal_name">
-            <com.google.android.material.textfield.TextInputEditText
-                android:id="@+id/input_meal_name"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:inputType="textCapSentences"
-                android:maxLines="1"
-                android:imeOptions="actionNext" />
-        </com.google.android.material.textfield.TextInputLayout>
-        <com.google.android.material.textfield.TextInputLayout
-            style="@style/FitLog.Field"
-            android:hint="@string/calories">
-            <com.google.android.material.textfield.TextInputEditText
-                android:id="@+id/input_calories"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:inputType="numberDecimal"
-                android:maxLines="1"
-                android:imeOptions="actionNext" />
-        </com.google.android.material.textfield.TextInputLayout>
-        <com.google.android.material.textfield.TextInputLayout
-            style="@style/FitLog.Field"
-            android:hint="@string/protein">
-            <com.google.android.material.textfield.TextInputEditText
-                android:id="@+id/input_protein"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:inputType="numberDecimal"
-                android:maxLines="1"
-                android:imeOptions="actionNext" />
-        </com.google.android.material.textfield.TextInputLayout>
-        <com.google.android.material.textfield.TextInputLayout
-            style="@style/FitLog.Field"
-            android:hint="@string/carbs">
-            <com.google.android.material.textfield.TextInputEditText
-                android:id="@+id/input_carbs"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:inputType="numberDecimal"
-                android:maxLines="1"
-                android:imeOptions="actionNext" />
-        </com.google.android.material.textfield.TextInputLayout>
-        <com.google.android.material.textfield.TextInputLayout
-            style="@style/FitLog.Field"
-            android:hint="@string/fat">
-            <com.google.android.material.textfield.TextInputEditText
-                android:id="@+id/input_fat"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:inputType="numberDecimal"
-                android:maxLines="1"
-                android:imeOptions="actionDone" />
-        </com.google.android.material.textfield.TextInputLayout>
+    android:orientation="vertical">
+    <include layout="@layout/form_header" />
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <LinearLayout style="@style/FitLog.Screen" android:paddingTop="8dp">
+            <TextView style="@style/FitLog.Overline" android:text="@string/overline_fitlog" />
+            <TextView style="@style/FitLog.Display" android:layout_marginTop="6dp"
+                android:text="@string/log_meal_heading" />
+            <TextView style="@style/FitLog.Body" android:layout_marginTop="6dp"
+                android:textSize="18sp" android:text="@string/log_meal_intro" />
+            <View style="@style/FitLog.Divider" android:layout_marginBottom="8dp" />
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/meal_date_layout"
+                    style="@style/FitLog.Field"
+                    android:layout_width="0dp"
+                    android:layout_weight="1.25"
+                    android:layout_marginEnd="12dp"
+                    android:hint="@string/date"
+                    app:startIconDrawable="@drawable/ic_schedule">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/input_meal_date"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:cursorVisible="false"
+                        android:focusable="false"
+                        android:inputType="none"
+                        android:singleLine="true"
+                        android:textSize="15sp" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/FitLog.MenuField"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:hint="@string/meal_category"
+                    app:endIconDrawable="@drawable/ic_chevron_down"
+                    app:startIconDrawable="@drawable/ic_nutrition">
+                    <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                        android:id="@+id/input_meal_category"
+                        android:maxLines="1"
+                        android:ellipsize="end"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="none"
+                        android:textSize="15sp" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/FitLog.Field"
+                android:hint="@string/meal_name">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/input_meal_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textCapSentences"
+                    android:maxLines="1"
+                    android:imeOptions="actionNext"
+                    android:textSize="18sp" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <LinearLayout style="@style/FitLog.NutrientRow">
+                <ImageView style="@style/FitLog.Icon" android:src="@drawable/ic_calories" />
+                <TextView style="@style/FitLog.NutrientLabel" android:text="@string/calories_label"
+                    android:labelFor="@id/input_calories" />
+                <EditText android:id="@+id/input_calories" style="@style/FitLog.NutrientInput"
+                    android:autofillHints="" />
+                <TextView style="@style/FitLog.Body" android:text="@string/kcal_unit"
+                    android:importantForAccessibility="no" />
+            </LinearLayout>
+            <LinearLayout style="@style/FitLog.NutrientRow">
+                <ImageView style="@style/FitLog.Icon" android:src="@drawable/ic_protein" />
+                <TextView style="@style/FitLog.NutrientLabel" android:text="@string/protein_label"
+                    android:labelFor="@id/input_protein" />
+                <EditText android:id="@+id/input_protein" style="@style/FitLog.NutrientInput"
+                    android:autofillHints="" />
+                <TextView style="@style/FitLog.Body" android:text="@string/unit_g"
+                    android:importantForAccessibility="no" />
+            </LinearLayout>
+            <LinearLayout style="@style/FitLog.NutrientRow">
+                <ImageView style="@style/FitLog.Icon" android:src="@drawable/ic_carbs" />
+                <TextView style="@style/FitLog.NutrientLabel" android:text="@string/carbs_label"
+                    android:labelFor="@id/input_carbs" />
+                <EditText android:id="@+id/input_carbs" style="@style/FitLog.NutrientInput"
+                    android:autofillHints="" />
+                <TextView style="@style/FitLog.Body" android:text="@string/unit_g"
+                    android:importantForAccessibility="no" />
+            </LinearLayout>
+            <LinearLayout style="@style/FitLog.NutrientRow">
+                <ImageView style="@style/FitLog.Icon" android:src="@drawable/ic_fat" />
+                <TextView style="@style/FitLog.NutrientLabel" android:text="@string/fat_label"
+                    android:labelFor="@id/input_fat" />
+                <EditText android:id="@+id/input_fat" style="@style/FitLog.NutrientInput"
+                    android:autofillHints="" android:imeOptions="actionDone" />
+                <TextView style="@style/FitLog.Body" android:text="@string/unit_g"
+                    android:importantForAccessibility="no" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout style="@style/FitLog.Footer">
         <com.google.android.material.button.MaterialButton
-            android:id="@+id/save_meal" style="@style/FitLog.Button" android:text="@string/save_meal" />
+            android:id="@+id/cancel_meal"
+            style="@style/FitLog.CancelButton"
+            android:layout_marginEnd="16dp"
+            android:text="@string/cancel_meal" />
         <com.google.android.material.button.MaterialButton
-            android:id="@+id/cancel_meal" style="@style/FitLog.CancelButton" android:text="@string/cancel_meal" />
+            android:id="@+id/save_meal"
+            style="@style/FitLog.Button"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:text="@string/save_meal" />
     </LinearLayout>
-</androidx.core.widget.NestedScrollView>
+</LinearLayout>

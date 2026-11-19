@@ -1,0 +1,12 @@
+<resources>
+    <color name="fitlog_background">#121513</color>
+    <color name="fitlog_surface">#1D221F</color>
+    <color name="fitlog_text">#F1F4F1</color>
+    <color name="fitlog_muted">#AEB8B1</color>
+    <color name="fitlog_border">#3E4842</color>
+    <color name="fitlog_track">#3A423D</color>
+    <color name="fitlog_selected">#2C4836</color>
+    <color name="fitlog_accent">#9DEBB4</color>
+    <color name="fitlog_on_accent">#0E2A19</color>
+    <color name="fitlog_chart_fill">#409DEBB4</color>
+</resources>

@@ -1,59 +1,165 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:fillViewport="true">
-    <LinearLayout style="@style/FitLog.Screen">
-        <TextView style="@style/FitLog.Title" android:text="@string/log_workout" />
-        <TextView style="@style/FitLog.Body" android:text="@string/form_notice" />
-        <com.google.android.material.textfield.TextInputLayout
-            style="@style/FitLog.Field"
-            android:hint="@string/exercise">
-            <com.google.android.material.textfield.TextInputEditText
-                android:id="@+id/input_exercise"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:inputType="textCapSentences"
-                android:maxLines="1"
-                android:imeOptions="actionNext" />
-        </com.google.android.material.textfield.TextInputLayout>
-        <com.google.android.material.textfield.TextInputLayout
-            style="@style/FitLog.Field"
-            android:hint="@string/sets">
-            <com.google.android.material.textfield.TextInputEditText
-                android:id="@+id/input_sets"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:inputType="number"
-                android:maxLines="1"
-                android:imeOptions="actionNext" />
-        </com.google.android.material.textfield.TextInputLayout>
-        <com.google.android.material.textfield.TextInputLayout
-            style="@style/FitLog.Field"
-            android:hint="@string/reps">
-            <com.google.android.material.textfield.TextInputEditText
-                android:id="@+id/input_reps"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:inputType="number"
-                android:maxLines="1"
-                android:imeOptions="actionNext" />
-        </com.google.android.material.textfield.TextInputLayout>
-        <com.google.android.material.textfield.TextInputLayout
-            style="@style/FitLog.Field"
-            android:hint="@string/weight">
-            <com.google.android.material.textfield.TextInputEditText
-                android:id="@+id/input_weight"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:inputType="numberDecimal"
-                android:maxLines="1"
-                android:imeOptions="actionDone" />
-        </com.google.android.material.textfield.TextInputLayout>
+    android:orientation="vertical">
+    <include layout="@layout/form_header" />
+    <LinearLayout
+        android:id="@+id/workout_timer_panel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="20dp"
+        android:visibility="gone">
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <TextView style="@style/FitLog.Caption" android:text="@string/elapsed_workout_time" />
+            <Chronometer android:id="@+id/workout_clock" style="@style/FitLog.Title" />
+        </LinearLayout>
         <com.google.android.material.button.MaterialButton
-            android:id="@+id/save_workout" style="@style/FitLog.Button" android:text="@string/save_workout" />
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/cancel_workout" style="@style/FitLog.CancelButton" android:text="@string/cancel_workout" />
+            android:id="@+id/workout_pause"
+            style="@style/FitLog.AccentLink"
+            android:minHeight="48dp"
+            android:text="@string/pause_workout" />
     </LinearLayout>
-</androidx.core.widget.NestedScrollView>
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <LinearLayout style="@style/FitLog.Screen" android:paddingTop="8dp">
+            <TextView android:id="@+id/workout_overline" style="@style/FitLog.Overline" android:text="@string/overline_fitlog" />
+            <TextView android:id="@+id/workout_heading" style="@style/FitLog.Display" android:layout_marginTop="6dp"
+                android:textSize="42sp" android:text="@string/log_workout_heading" />
+            <LinearLayout android:id="@+id/workout_intro" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:gravity="center_vertical">
+                <TextView style="@style/FitLog.Body" android:layout_width="0dp"
+                    android:layout_weight="1" android:textSize="18sp"
+                    android:text="@string/log_workout_intro" />
+                <TextView style="@style/FitLog.Display" android:layout_marginStart="16dp"
+                    android:importantForAccessibility="no" android:text="//"
+                    android:textColor="@color/fitlog_accent" android:textStyle="italic"
+                    android:fontFamily="sans-serif" android:textSize="34sp" />
+            </LinearLayout>
+            <View style="@style/FitLog.Divider" android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/active_exercise_summary"
+                style="@style/FitLog.Body"
+                android:visibility="gone" />
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/FitLog.MenuField"
+                android:hint="@string/exercise"
+                app:endIconMode="dropdown_menu"
+                app:endIconDrawable="@drawable/ic_chevron_down"
+                app:startIconDrawable="@drawable/ic_workouts">
+                <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                    android:id="@+id/input_exercise"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:completionThreshold="1"
+                    android:inputType="textCapSentences"
+                    android:imeOptions="actionNext"
+                    android:maxLines="1"
+                    android:textSize="18sp" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/FitLog.Field"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="12dp"
+                    android:hint="@string/sets"
+                    app:startIconDrawable="@drawable/ic_sets">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/input_sets"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="number"
+                        android:imeOptions="actionNext"
+                        android:maxLines="1"
+                        android:textSize="18sp" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/FitLog.Field"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:hint="@string/reps"
+                    app:startIconDrawable="@drawable/ic_reps">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/input_reps"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="number"
+                        android:imeOptions="actionNext"
+                        android:maxLines="1"
+                        android:textSize="18sp" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/FitLog.Field"
+                android:id="@+id/workout_weight_field"
+                android:hint="@string/weight"
+                app:startIconDrawable="@drawable/ic_weight">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/input_weight"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="numberDecimal"
+                    android:imeOptions="actionNext"
+                    android:maxLines="1"
+                    android:textSize="18sp" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/FitLog.Field"
+                android:hint="@string/notes"
+                app:placeholderText="@string/notes_hint"
+                app:startIconDrawable="@drawable/ic_notes">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/input_notes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textCapSentences|textMultiLine"
+                    android:maxLines="4"
+                    android:textSize="17sp" />
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout
+        android:id="@+id/workout_finish_panel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="20dp"
+        android:visibility="gone">
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/discard_session"
+            style="@style/FitLog.AccentLink"
+            android:minHeight="48dp"
+            android:text="@string/discard_workout" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/finish_session"
+            style="@style/FitLog.AccentLink"
+            android:minHeight="48dp"
+            android:text="@string/finish_workout" />
+    </LinearLayout>
+    <LinearLayout style="@style/FitLog.Footer">
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/cancel_workout"
+            style="@style/FitLog.CancelButton"
+            android:layout_marginEnd="16dp"
+            android:text="@string/cancel_workout" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/save_workout"
+            style="@style/FitLog.Button"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:text="@string/save_workout"
+            app:icon="@drawable/ic_check" />
+    </LinearLayout>
+</LinearLayout>

@@ -4,15 +4,178 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:fillViewport="true">
-    <LinearLayout style="@style/FitLog.Screen">
-        <TextView style="@style/FitLog.Title" android:text="@string/app_name" />
-        <TextView style="@style/FitLog.Body" android:text="@string/home_intro" />
-        <TextView style="@style/FitLog.Body" android:text="@string/mockup_notice" />
-        <TextView style="@style/FitLog.Section" android:text="@string/daily_workout" />
-        <TextView style="@style/FitLog.Card" android:text="@string/workout_summary" />
-        <TextView style="@style/FitLog.Section" android:text="@string/calorie_summary" />
-        <TextView style="@style/FitLog.Card" android:text="@string/calorie_summary_empty" />
-        <TextView style="@style/FitLog.Section" android:text="@string/upcoming_workout" />
-        <TextView style="@style/FitLog.Card" android:text="@string/upcoming_empty" />
+    <LinearLayout style="@style/FitLog.Screen" android:paddingTop="20dp">
+        <TextView style="@style/FitLog.Title" android:id="@+id/home_title"
+            android:fontFamily="sans-serif-black" android:textStyle="normal"
+            android:textSize="40sp" android:text="@string/app_name" />
+        <TextView style="@style/FitLog.Body" android:id="@+id/home_date" android:textSize="18sp" />
+        <View style="@style/FitLog.Divider" />
+
+        <!-- Today's workout hero -->
+        <LinearLayout style="@style/FitLog.Card" android:orientation="horizontal"
+            android:layout_marginTop="16dp" android:baselineAligned="false">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1.1"
+                android:layout_marginEnd="14dp"
+                android:orientation="vertical">
+                <TextView style="@style/FitLog.Overline" android:text="@string/daily_workout" />
+                <TextView style="@style/FitLog.Title" android:id="@+id/home_workout_title"
+                    android:layout_marginTop="6dp" android:textSize="24sp"
+                    android:text="@string/no_session_today" />
+                <TextView style="@style/FitLog.Caption" android:id="@+id/home_workout_focus"
+                    android:layout_marginTop="6dp" android:text="@string/no_session_today_detail" />
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/home_log_workout"
+                    style="@style/FitLog.Button"
+                    android:layout_marginTop="12dp"
+                    android:paddingHorizontal="12dp"
+                    android:text="@string/log_workout"
+                    app:icon="@drawable/ic_workouts" />
+            </LinearLayout>
+            <ImageView
+                android:id="@+id/home_workout_photo"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:minHeight="176dp"
+                android:layout_weight="0.9"
+                android:background="@drawable/mockup_card"
+                android:clipToOutline="true"
+                android:importantForAccessibility="no"
+                android:scaleType="centerCrop"
+                android:src="@drawable/photo_upper_portrait" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/home_timed_workout"
+            style="@style/FitLog.Button"
+            android:layout_marginTop="12dp"
+            android:text="@string/start_workout" />
+
+        <!-- Add meal row -->
+        <LinearLayout style="@style/FitLog.Card"
+            android:id="@+id/home_add_meal"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:minHeight="64dp"
+            android:paddingVertical="8dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackground">
+            <ImageView style="@style/FitLog.Icon" android:src="@drawable/ic_nutrition" />
+            <TextView style="@style/FitLog.Strong" android:layout_width="0dp"
+                android:layout_weight="1" android:layout_marginStart="16dp"
+                android:textSize="18sp" android:text="@string/add_meal" />
+            <ImageView style="@style/FitLog.Icon" android:src="@drawable/ic_chevron_right" />
+        </LinearLayout>
+
+        <!-- Nutrition summary -->
+        <LinearLayout style="@style/FitLog.Card" android:paddingTop="4dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical">
+                <TextView style="@style/FitLog.Overline" android:layout_width="0dp"
+                    android:layout_weight="1" android:text="@string/calorie_summary" />
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/home_view_nutrition"
+                    style="@style/FitLog.LinkButton"
+                    android:text="@string/view_details"
+                    app:icon="@drawable/ic_chevron_right" />
+            </LinearLayout>
+            <TextView style="@style/FitLog.Caption" android:id="@+id/home_nutrition_empty"
+                android:text="@string/no_meals_today" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center_vertical"
+                android:baselineAligned="false">
+                <FrameLayout
+                    android:id="@+id/home_ring_group"
+                    android:layout_width="128dp"
+                    android:layout_height="128dp"
+                    android:focusable="true">
+                    <com.google.android.material.progressindicator.CircularProgressIndicator
+                        android:id="@+id/home_ring"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:importantForAccessibility="no"
+                        android:max="100"
+                        app:indicatorSize="128dp"
+                        app:trackThickness="10dp"
+                        app:trackCornerRadius="5dp"
+                        app:indicatorTrackGapSize="0dp"
+                        app:indicatorInset="0dp"
+                        app:trackColor="@color/fitlog_track"
+                        app:indicatorColor="@color/fitlog_accent" />
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical">
+                        <TextView style="@style/FitLog.Title" android:id="@+id/home_kcal"
+                            android:layout_width="96dp" android:layout_height="34dp" android:gravity="center" android:maxLines="1"
+                            app:autoSizeTextType="uniform" app:autoSizeMinTextSize="14sp"
+                            app:autoSizeMaxTextSize="26sp" android:text="@string/zero" />
+                        <TextView style="@style/FitLog.Caption" android:id="@+id/home_kcal_goal"
+                            android:layout_width="96dp" android:layout_height="20dp"
+                            android:gravity="center" android:maxLines="1"
+                            app:autoSizeTextType="uniform" app:autoSizeMinTextSize="9sp"
+                            app:autoSizeMaxTextSize="14sp" android:text="@string/kcal_unit" />
+                    </LinearLayout>
+                </FrameLayout>
+                <View style="@style/FitLog.VDivider" android:layout_height="112dp"
+                    android:layout_marginHorizontal="16dp" />
+                <LinearLayout
+                    android:id="@+id/home_macros"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <include layout="@layout/macro_row" android:id="@+id/home_protein" />
+                    <include layout="@layout/macro_row" android:id="@+id/home_carbs" />
+                    <include layout="@layout/macro_row" android:id="@+id/home_fat" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Next session -->
+        <LinearLayout style="@style/FitLog.Card">
+            <TextView style="@style/FitLog.Overline" android:text="@string/next_session" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center_vertical">
+                <ImageView style="@style/FitLog.Icon" android:layout_width="28dp"
+                    android:layout_height="28dp" android:src="@drawable/ic_schedule" />
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="16dp"
+                    android:orientation="vertical">
+                    <TextView style="@style/FitLog.Title" android:id="@+id/home_next_title"
+                        android:textSize="20sp" android:text="@string/next_session_empty" />
+                    <TextView style="@style/FitLog.Caption" android:id="@+id/home_next_detail"
+                        android:text="@string/next_session_empty_detail" />
+                </LinearLayout>
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/home_open_schedule"
+                    style="@style/Widget.Material3.Button.IconButton.Filled.Tonal"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    android:contentDescription="@string/open_schedule"
+                    app:backgroundTint="@color/fitlog_selected"
+                    app:cornerRadius="12dp"
+                    app:icon="@drawable/ic_chevron_right"
+                    app:iconTint="@color/fitlog_accent" />
+            </LinearLayout>
+        </LinearLayout>
     </LinearLayout>
 </androidx.core.widget.NestedScrollView>

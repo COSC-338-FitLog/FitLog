@@ -1,29 +1,30 @@
 <resources>
-    <style name="Base.Theme.FitLog" parent="Theme.Material3.Light.NoActionBar" />
-    <style name="Theme.FitLog" parent="Base.Theme.FitLog">
-        <item name="colorPrimary">@color/black</item>
-        <item name="colorOnPrimary">@color/white</item>
-        <item name="colorPrimaryContainer">@color/fitlog_gray_selected</item>
-        <item name="colorOnPrimaryContainer">@color/black</item>
-        <item name="colorSecondary">@color/fitlog_gray_text</item>
-        <item name="colorOnSecondary">@color/white</item>
-        <item name="colorSecondaryContainer">@color/fitlog_gray_selected</item>
-        <item name="colorOnSecondaryContainer">@color/black</item>
-        <item name="colorSurface">@color/white</item>
-        <item name="colorSurfaceVariant">@color/fitlog_gray_surface</item>
-        <item name="colorSurfaceContainerLowest">@color/white</item>
-        <item name="colorSurfaceContainerLow">@color/fitlog_gray_surface</item>
-        <item name="colorSurfaceContainer">@color/fitlog_gray_surface</item>
-        <item name="colorSurfaceContainerHigh">@color/fitlog_gray_surface</item>
-        <item name="colorSurfaceContainerHighest">@color/fitlog_gray_selected</item>
-        <item name="colorOnSurface">@color/black</item>
-        <item name="colorOnSurfaceVariant">@color/fitlog_gray_text</item>
-        <item name="colorOutline">@color/fitlog_gray_border</item>
-        <item name="colorControlActivated">@color/black</item>
-        <item name="android:colorAccent">@color/black</item>
-        <item name="android:windowBackground">@color/white</item>
-        <item name="android:textColorPrimary">@color/black</item>
-        <item name="android:textColorSecondary">@color/fitlog_gray_text</item>
-        <item name="android:windowLightStatusBar">true</item>
+    <style name="Theme.FitLog" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/fitlog_accent</item>
+        <item name="colorOnPrimary">@color/fitlog_on_accent</item>
+        <item name="colorPrimaryContainer">@color/fitlog_selected</item>
+        <item name="colorOnPrimaryContainer">@color/fitlog_text</item>
+        <item name="colorSecondary">@color/fitlog_accent</item>
+        <item name="colorOnSecondary">@color/fitlog_on_accent</item>
+        <item name="colorSecondaryContainer">@color/fitlog_selected</item>
+        <item name="colorOnSecondaryContainer">@color/fitlog_text</item>
+        <item name="colorSurface">@color/fitlog_background</item>
+        <item name="colorSurfaceVariant">@color/fitlog_surface</item>
+        <item name="colorSurfaceContainerLowest">@color/fitlog_surface</item>
+        <item name="colorSurfaceContainerLow">@color/fitlog_surface</item>
+        <item name="colorSurfaceContainer">@color/fitlog_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/fitlog_surface</item>
+        <item name="colorSurfaceContainerHighest">@color/fitlog_surface</item>
+        <item name="colorOnSurface">@color/fitlog_text</item>
+        <item name="colorOnSurfaceVariant">@color/fitlog_muted</item>
+        <item name="colorOutline">@color/fitlog_border</item>
+        <item name="colorOutlineVariant">@color/fitlog_border</item>
+        <item name="colorControlActivated">@color/fitlog_accent</item>
+        <item name="android:colorAccent">@color/fitlog_accent</item>
+        <item name="android:windowBackground">@color/fitlog_background</item>
+        <item name="android:textColorPrimary">@color/fitlog_text</item>
+        <item name="android:textColorSecondary">@color/fitlog_muted</item>
+        <item name="android:windowLightStatusBar">@bool/light_bars</item>
+        <item name="android:windowLightNavigationBar">@bool/light_bars</item>
     </style>
 </resources>

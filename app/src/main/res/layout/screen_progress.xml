@@ -5,12 +5,75 @@
     android:layout_height="match_parent"
     android:fillViewport="true">
     <LinearLayout style="@style/FitLog.Screen">
-        <TextView style="@style/FitLog.Title" android:text="@string/progress" />
-        <TextView style="@style/FitLog.Body" android:text="@string/progress_intro" />
-        <TextView style="@style/FitLog.Body" android:text="@string/mockup_notice" />
-        <TextView style="@style/FitLog.Section" android:text="@string/workout_history" />
-        <TextView style="@style/FitLog.Card" android:text="@string/history_empty" />
-        <TextView style="@style/FitLog.Section" android:text="@string/progress_chart" />
-        <TextView style="@style/FitLog.Card" android:text="@string/chart_placeholder" android:minHeight="200dp" android:gravity="center" />
+        <TextView style="@style/FitLog.AppBar" android:text="@string/app_name" />
+        <TextView style="@style/FitLog.Display" android:layout_marginTop="4dp"
+            android:text="@string/progress" />
+        <com.google.android.material.button.MaterialButtonToggleGroup
+            android:id="@+id/progress_range"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            app:checkedButton="@id/range_week"
+            app:selectionRequired="true"
+            app:singleSelection="true">
+            <com.google.android.material.button.MaterialButton android:id="@+id/range_week"
+                style="@style/FitLog.Segment" android:text="@string/week" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/range_month"
+                style="@style/FitLog.Segment" android:text="@string/month" />
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/exercise_selector"
+            style="@style/FitLog.MenuField"
+            android:layout_marginTop="16dp"
+            android:hint="@string/exercise_selector"
+            app:endIconDrawable="@drawable/ic_chevron_down"
+            app:startIconDrawable="@drawable/ic_workouts">
+            <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                android:id="@+id/exercise_choice"
+                        android:maxLines="1"
+                        android:ellipsize="end"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="none"
+                android:textSize="17sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <LinearLayout style="@style/FitLog.Card" android:layout_marginTop="16dp">
+            <TextView style="@style/FitLog.Title" android:textSize="20sp"
+                android:text="@string/best_set_weight" />
+            <TextView android:id="@+id/chart_weight_unit" style="@style/FitLog.Caption" />
+            <com.example.fitlog.LineChartView
+                android:id="@+id/weight_trend"
+                android:layout_width="match_parent"
+                android:layout_height="170dp"
+                android:layout_marginTop="4dp" />
+            <TextView android:id="@+id/chart_empty" style="@style/FitLog.Body"
+                android:layout_width="match_parent" android:layout_marginTop="8dp"
+                android:text="@string/chart_placeholder" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/FitLog.Card" android:id="@+id/best_set_card"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:focusable="true">
+            <ImageView style="@style/FitLog.IconTile" android:layout_width="64dp"
+                android:layout_height="64dp" android:padding="18dp"
+                android:src="@drawable/ic_trophy" />
+            <View style="@style/FitLog.VDivider" android:layout_height="52dp"
+                android:layout_marginHorizontal="18dp" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical">
+                <TextView style="@style/FitLog.Body" android:textSize="18sp"
+                    android:text="@string/best_set" />
+                <TextView style="@style/FitLog.Display" android:id="@+id/best_set_value"
+                    android:textColor="@color/fitlog_accent" android:textSize="32sp"
+                    android:fontFamily="sans-serif" android:textStyle="bold" />
+                <TextView style="@style/FitLog.Caption" android:id="@+id/best_set_detail" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView style="@style/FitLog.Section" android:layout_marginTop="20dp"
+            android:text="@string/recent_sessions" />
+        <LinearLayout style="@style/FitLog.Card" android:id="@+id/workout_history_entries"
+            android:paddingVertical="4dp" />
     </LinearLayout>
 </androidx.core.widget.NestedScrollView>
