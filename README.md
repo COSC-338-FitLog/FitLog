@@ -215,7 +215,7 @@ YouTube Link: https://youtu.be/ISSQvrt1pZ8
   - [] Users can set reminders for upcoming workouts.
     
 [Add video/gif of your current application that shows build progress]
-<img src="YOUR_WIREFRAME_IMAGE_URL" width=600>
+Demo Video: https://youtu.be/U7a5XjoQU_I
 
 ## App Demo Video
 
