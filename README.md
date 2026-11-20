@@ -179,13 +179,39 @@ YouTube Link: https://youtu.be/ISSQvrt1pZ8
 
 ## GitHub Project board
 
-[Add screenshot of your Project Board with the updated status of issues for Milestone 3. Note that these should include the updated issues you worked on for this sprint and not be a duplicate of Milestone 2 Project board.] <img src="YOUR_WIREFRAME_IMAGE_URL" width=600>
+<img width="1440" height="767" alt="image" src="https://github.com/user-attachments/assets/03fdcbab-106b-47f5-8cef-87638e025a9f" />
 
 ## Completed user stories
 
-- List the completed user stories from this unit
-- List any pending user stories / any user stories you decided to cut
-from the original requirements
+- - **Workout Planner Screen**
+  - [X] Users can browse exercise routines based on their fitness goals.
+  - [X] Users can select exercises and add them to their workout plans.
+  - [X] Users can access their planned workouts.
+
+- **Workout Logging Screen**
+  - [X] Users can record completed exercises, sets, reps, and weights.
+  - [X] Users can save their workout sessions.
+  - [X] Users can add notes about their workout experiences.
+
+- **Meal Planner & Tracker Screen**
+  - [x] Users can plan meals based on their fitness goals.
+  - [X] Users can record meals and track calories and macronutrients.
+  - [X] Users can review their daily nutritional intake.
+
+- **Progress Tracking Screen**
+  - [X] Users can view charts and statistics showing their workout progress.
+  - [X] Users can review previously logged workouts.
+  - [X] Users can monitor improvements in strength and overall performance.
+
+- **Workout Schedule Screen**
+  - [X] Users can organize workouts into a weekly schedule.
+  - [X] Users can select workout days based on their availability.
+  - [X] Users can set reminders for upcoming workouts.
+
+- List any pending user stories / any user stories you decided to cut from the original requirements
+
+**Meal Planner & Tracker Screen**
+  - [x] Users can plan meals based on their fitness goals.
 
 [Add video/gif of your current application that shows build progress]
 <img src="YOUR_WIREFRAME_IMAGE_URL" width=600>
