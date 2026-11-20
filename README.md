@@ -194,7 +194,6 @@ YouTube Link: https://youtu.be/ISSQvrt1pZ8
   - [X] Users can add notes about their workout experiences.
 
 - **Meal Planner & Tracker Screen**
-  - [x] Users can plan meals based on their fitness goals.
   - [X] Users can record meals and track calories and macronutrients.
   - [X] Users can review their daily nutritional intake.
 
@@ -206,13 +205,15 @@ YouTube Link: https://youtu.be/ISSQvrt1pZ8
 - **Workout Schedule Screen**
   - [X] Users can organize workouts into a weekly schedule.
   - [X] Users can select workout days based on their availability.
-  - [X] Users can set reminders for upcoming workouts.
 
 - List any pending user stories / any user stories you decided to cut from the original requirements
 
 **Meal Planner & Tracker Screen**
-  - [x] Users can plan meals based on their fitness goals.
+  - [] Users can plan meals based on their fitness goals.
 
+**Workout Schedule Screen**
+  - [] Users can set reminders for upcoming workouts.
+    
 [Add video/gif of your current application that shows build progress]
 <img src="YOUR_WIREFRAME_IMAGE_URL" width=600>
 
