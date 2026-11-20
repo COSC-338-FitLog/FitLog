@@ -51,14 +51,14 @@ FitLog also helps users stay consistent through workout schedules, reminders, ac
   [X] Users can quickly access workout and meal tracking features.
 
 - **Workout Planner Screen**
-  - Users can browse exercise routines based on their fitness goals.
-  - Users can select exercises and add them to their workout plans.
-  - Users can access their planned workouts.
+  [X] Users can browse exercise routines based on their fitness goals.
+  [X] Users can select exercises and add them to their workout plans.
+  [X] Users can access their planned workouts.
 
 - **Workout Logging Screen**
-  - Users can record completed exercises, sets, reps, and weights.
-  - Users can save their workout sessions.
-  - Users can add notes about their workout experiences.
+  [X] Users can record completed exercises, sets, reps, and weights.
+  [X] Users can save their workout sessions.
+  [X] Users can add notes about their workout experiences.
 
 - **Meal Planner & Tracker Screen**
   [X] Users can plan meals based on their fitness goals.
@@ -66,14 +66,14 @@ FitLog also helps users stay consistent through workout schedules, reminders, ac
   [X] Users can review their daily nutritional intake.
 
 - **Progress Tracking Screen**
-  - Users can view charts and statistics showing their workout progress.
-  - Users can review previously logged workouts.
-  - Users can monitor improvements in strength and overall performance.
+  [X] Users can view charts and statistics showing their workout progress.
+  [X] Users can review previously logged workouts.
+  [X] Users can monitor improvements in strength and overall performance.
 
 - **Workout Schedule Screen**
-  - Users can organize workouts into a weekly schedule.
-  - Users can select workout days based on their availability.
-  - Users can set reminders for upcoming workouts.
+  [X] Users can organize workouts into a weekly schedule.
+  [X] Users can select workout days based on their availability.
+  [X] Users can set reminders for upcoming workouts.
 
 - **Achievements Screen (Optional)**
   - Users can view earned fitness badges.
