@@ -46,34 +46,34 @@ FitLog also helps users stay consistent through workout schedules, reminders, ac
 ### 2. Screen Archetypes
 
 - **Home / Dashboard Screen**
-  [X] Users can view an overview of their daily fitness activities.
-  [X] Users can see their scheduled workouts and daily nutritional intake.
-  [X] Users can quickly access workout and meal tracking features.
+  - [X] Users can view an overview of their daily fitness activities.
+  - [X] Users can see their scheduled workouts and daily nutritional intake.
+  - [X] Users can quickly access workout and meal tracking features.
 
 - **Workout Planner Screen**
-  [X] Users can browse exercise routines based on their fitness goals.
-  [X] Users can select exercises and add them to their workout plans.
-  [X] Users can access their planned workouts.
+  - [X] Users can browse exercise routines based on their fitness goals.
+  - [X] Users can select exercises and add them to their workout plans.
+  - [X] Users can access their planned workouts.
 
 - **Workout Logging Screen**
-  [X] Users can record completed exercises, sets, reps, and weights.
-  [X] Users can save their workout sessions.
-  [X] Users can add notes about their workout experiences.
+  - [X] Users can record completed exercises, sets, reps, and weights.
+  - [X] Users can save their workout sessions.
+  - [X] Users can add notes about their workout experiences.
 
 - **Meal Planner & Tracker Screen**
-  [X] Users can plan meals based on their fitness goals.
-  [X] Users can record meals and track calories and macronutrients.
-  [X] Users can review their daily nutritional intake.
+  - [x] Users can plan meals based on their fitness goals.
+  - [X] Users can record meals and track calories and macronutrients.
+  - [X] Users can review their daily nutritional intake.
 
 - **Progress Tracking Screen**
-  [X] Users can view charts and statistics showing their workout progress.
-  [X] Users can review previously logged workouts.
-  [X] Users can monitor improvements in strength and overall performance.
+  - [X] Users can view charts and statistics showing their workout progress.
+  - [X] Users can review previously logged workouts.
+  - [X] Users can monitor improvements in strength and overall performance.
 
 - **Workout Schedule Screen**
-  [X] Users can organize workouts into a weekly schedule.
-  [X] Users can select workout days based on their availability.
-  [X] Users can set reminders for upcoming workouts.
+  - [X] Users can organize workouts into a weekly schedule.
+  - [X] Users can select workout days based on their availability.
+  - [X] Users can set reminders for upcoming workouts.
 
 - **Achievements Screen (Optional)**
   - Users can view earned fitness badges.
