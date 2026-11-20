@@ -220,3 +220,4 @@ Demo Video: https://youtu.be/U7a5XjoQU_I
 ## App Demo Video
 
 - Embed the YouTube/Vimeo link of your Completed Demo Day prep video
+  Demo Day Prep: https://youtu.be/5jOs9MQctNQ
